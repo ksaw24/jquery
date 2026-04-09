@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+  <!-- DataTables -->
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="container mt-4">
+
+  <h1 class="text-center">Task Manager</h1>
+
+  <!-- FORMULARZ -->
+  <form id="taskForm" class="mb-3">
+    <input type="text" id="taskInput" name="task" class="form-control mb-2" placeholder="Wpisz zadanie">
+    <button class="btn btn-primary">Dodaj zadanie</button>
+  </form>
+
+  <!-- PRZYCISK -->
+  <button id="toggleTasks" class="btn btn-secondary mb-3">Pokaż/Ukryj zadania</button>
+
+  <!-- TABELA -->
+  <table id="taskTable" class="display">
+    <thead>
+      <tr>
+        <th>Zadanie</th>
+        <th>Status</th>
+        <th>Akcja</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- jQuery Validate -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+
+  <!-- DataTables -->
+  <script src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
